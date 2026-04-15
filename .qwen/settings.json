@@ -1,0 +1,22 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir *)",
+      "Bash(npm init *)",
+      "Bash(npm install *)",
+      "Bash(brew *)",
+      "Bash(npm create *)",
+      "Bash(npm start)",
+      "Bash(sleep *)",
+      "Bash(npm run *)",
+      "Bash(cat *)",
+      "Bash(pkill *)",
+      "Bash(lsof *)",
+      "Bash(node *)",
+      "Bash(nohup *)",
+      "Bash(npx *)",
+      "Bash(curl *)"
+    ]
+  },
+  "$version": 3
+}
